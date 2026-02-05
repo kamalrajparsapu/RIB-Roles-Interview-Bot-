@@ -12,6 +12,7 @@ __pycache__/
 venv/
 ENV/
 env/
+.env
 
 # -----------------------------
 # Distribution / packaging
@@ -93,4 +94,3 @@ docker-compose.override.yml
 # *.csv
 # *.parquet
 # *.json
-``
