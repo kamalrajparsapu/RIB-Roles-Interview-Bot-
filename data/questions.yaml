@@ -1,0 +1,143 @@
+
+roles:
+  python_backend:
+    theory:
+      - id: pyb_1
+        question: "Explain the differences between threads and asyncio in Python."
+        difficulty: medium
+        tags: [python, concurrency]
+        rubric:
+          excellent: "Explains threading vs event loop, blocking IO, CPU vs IO-bound, GIL implications, when to choose each."
+          good: "Covers key differences and mentions GIL or IO-bound workloads."
+          poor: "Vague or incorrect distinction."
+      - id: pyb_2
+        question: "Design a pagination strategy for a large dataset in a REST API."
+        difficulty: medium
+        tags: [api, design]
+        rubric:
+          excellent: "Offset vs cursor vs keyset, tradeoffs, consistency, sorting, total counts, links, performance."
+          good: "Offset and cursor with some tradeoffs."
+          poor: "Only offset; lacks detail."
+    coding:
+      - id: py_code_1
+        title: "Array Sum"
+        prompt: |
+          Write a function `array_sum(nums: list[int]) -> int` that returns the sum of integers.
+        signature: "def array_sum(nums: list[int]) -> int:"
+        tests:
+          - input: [1, 2, 3]
+            output: 6
+          - input: [-1, 5, 0, 3]
+            output: 7
+          - input: []
+            output: 0
+
+  data_engineer:
+    theory:
+      - id: de_1
+        question: "When would you choose Spark over a traditional SQL warehouse?"
+        difficulty: medium
+        tags: [spark, warehousing]
+        rubric:
+          excellent: "Discusses scale, semi/unstructured, ML iteration, costs, latency, schema-on-read vs write."
+          good: "Mentions scale and batch processing."
+          poor: "Superficial differences."
+    coding:
+      - id: de_code_1
+        title: "Even Filter"
+        prompt: |
+          Implement `filter_even(nums: list[int]) -> list[int]` returning only even numbers.
+        signature: "def filter_even(nums: list[int]) -> list[int]:"
+        tests:
+          - input: [1,2,3,4,5,6]
+            output: [2,4,6]
+          - input: []
+            output: []
+          - input: [7,9]
+            output: []
+
+  devops:
+    theory:
+      - id: dev_1
+        question: "Blue-Green vs Rolling deployments: differences and when to use each?"
+        difficulty: medium
+        tags: [deployments, devops]
+        rubric:
+          excellent: "Traffic switching, risk, downtime, infra costs, rollback strategies, canary relation."
+          good: "High-level differences and a use case."
+          poor: "Vague definitions only."
+    coding:
+      - id: dev_code_1
+        title: "Count Errors"
+        prompt: |
+          Write `count_errors(lines: list[str]) -> int` that counts occurrences of the word "ERROR".
+        signature: "def count_errors(lines: list[str]) -> int:"
+        tests:
+          - input: ["INFO start", "ERROR bad", "WARN ok", "ERROR fail"]
+            output: 2
+          - input: []
+            output: 0
+
+  frontend_react:
+    theory:
+      - id: fe_1
+        question: "Explain reconciliation and keys in React lists. Why do they matter?"
+        difficulty: easy
+        tags: [react]
+        rubric:
+          excellent: "Virtual DOM diffing, stable identity, prevents re-mounts, performance, correctness."
+          good: "Explains keys for list items and performance."
+          poor: "Only basic definition."
+    coding:
+      - id: fe_code_1
+        title: "String Reverse"
+        prompt: |
+          Implement `rev(s: str) -> str` to reverse a string.
+        signature: "def rev(s: str) -> str:"
+        tests:
+          - input: "abc"
+            output: "cba"
+          - input: ""
+            output: ""
+
+  qa_automation:
+    theory:
+      - id: qa_1
+        question: "What is the testing pyramid? How would you apply it in a microservices setup?"
+        difficulty: medium
+        tags: [testing]
+        rubric:
+          excellent: "Unit/integration/e2e ratios, contract tests, flakiness, speed vs confidence, tooling."
+          good: "Pyramid and a microservices note."
+          poor: "Vague."
+    coding:
+      - id: qa_code_1
+        title: "Unique Items"
+        prompt: |
+          Implement `unique_items(nums: list[int]) -> list[int]` returning items without duplicates (order preserved).
+        signature: "def unique_items(nums: list[int]) -> list[int]:"
+        tests:
+          - input: [1,2,2,3,1,4]
+            output: [1,2,3,4]
+
+  ml_engineer:
+    theory:
+      - id: ml_1
+        question: "Precision vs Recall vs F1: define and give a scenario where recall matters most."
+        difficulty: easy
+        tags: [ml, metrics]
+        rubric:
+          excellent: "Math definitions, confusion matrix, imbalanced classes, medical screening example."
+          good: "Defines and gives a scenario."
+          poor: "Partial or incorrect definitions."
+    coding:
+      - id: ml_code_1
+        title: "Mean of List"
+        prompt: |
+          Implement `mean(nums: list[float]) -> float` returning arithmetic mean (0 if empty).
+        signature: "def mean(nums: list[float]) -> float:"
+        tests:
+          - input: [1,2,3]
+            output: 2.0
+          - input: []
+            output: 0

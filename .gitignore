@@ -1,0 +1,96 @@
+# -----------------------------
+# Python / Byte-compiled files
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# -----------------------------
+# Virtual environments
+# -----------------------------
+.venv/
+venv/
+ENV/
+env/
+
+# -----------------------------
+# Distribution / packaging
+# -----------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# -----------------------------
+# Test / coverage
+# -----------------------------
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.cache/
+
+# -----------------------------
+# Jupyter / notebooks
+# -----------------------------
+.ipynb_checkpoints/
+
+# -----------------------------
+# IDEs / editors
+# -----------------------------
+.vscode/
+.idea/
+*.iml
+
+# -----------------------------
+# OS junk files
+# -----------------------------
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# -----------------------------
+# Logs
+# -----------------------------
+*.log
+logs/
+log/
+
+# -----------------------------
+# Environment & secrets
+# -----------------------------
+.env
+.env.*
+*.env
+secrets/
+*.key
+*.pem
+
+# -----------------------------
+# Streamlit (if used)
+# -----------------------------
+.streamlit/secrets.toml
+
+# -----------------------------
+# Local databases / runtime files
+# -----------------------------
+*.sqlite3
+*.db
+
+# -----------------------------
+# Docker (optional local overrides)
+# -----------------------------
+docker-compose.override.yml
+
+# -----------------------------
+# Data artifacts (OPTIONAL)
+# Uncomment if your /data is not meant to be versioned
+# -----------------------------
+# data/
+# *.csv
+# *.parquet
+# *.json
+``
